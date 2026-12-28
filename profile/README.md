@@ -39,6 +39,10 @@ The free plan includes 50 messages a day and one device. See [pricing](https://p
 | [**Python**](https://github.com/PocketAlert/pocketalert-python) | `pip install pocketalert` | Python 3.10+ |
 | [**Go**](https://github.com/PocketAlert/pocketalert-go) | `go get github.com/PocketAlert/pocketalert-go` | Go 1.22+ |
 | [**PHP**](https://github.com/PocketAlert/pocketalert-php) | `composer require pocketalert/pocketalert-php` | PHP 8.1+ |
+| [**Laravel**](https://github.com/PocketAlert/laravel-client) | `composer require pocketalert/laravel-client` | Laravel 12+, PHP 8.2+ |
+| [**.NET**](https://github.com/PocketAlert/pocketalert-dotnet) | `dotnet add package PocketAlert` | .NET 8+ or .NET Framework 4.6.2+ |
+| [**Ruby**](https://github.com/PocketAlert/pocketalert-ruby) | `bundle add pocketalert` | Ruby 3.2+ |
+| [**Rust**](https://github.com/PocketAlert/pocketalert-rust) | `cargo add pocketalert` | Rust 1.85+ |
 
 Every SDK reads the key from `POCKETALERT_API_KEY`. This is how a Node.js script asks before it deploys:
 
@@ -59,7 +63,7 @@ if (answer?.option === 'approve') {
 }
 ```
 
-Another language? Use the [REST API](https://info.pocketalert.app/getting-started) or the [OpenAPI file](https://pocketalert.app/openapi.json).
+Examples for each language: [pocketalert.app/sdks](https://pocketalert.app/sdks). Another language? Use the [REST API](https://info.pocketalert.app/getting-started) or the [OpenAPI file](https://pocketalert.app/openapi.json).
 
 ## Tools
 
